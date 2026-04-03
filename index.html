@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KP Astrology Suite</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Comprehensive KP Astrology Platform</p>
+        <h1>KP Astrology Suite</h1>
+        <p>
+          Explore charting, prediction, timing, and reporting tools aligned with
+          Krishnamurti Paddhati principles.
+        </p>
+      </div>
+      <div class="hero-actions">
+        <button id="exportJsonBtn">Export Features (JSON)</button>
+        <button id="exportMarkdownBtn">Export Features (Markdown)</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="controls">
+        <label>
+          Search Features
+          <input id="searchInput" type="search" placeholder="e.g. Vimshottari, Panchang" />
+        </label>
+        <label>
+          Category
+          <select id="categorySelect">
+            <option value="all">All Categories</option>
+          </select>
+        </label>
+      </section>
+
+      <section id="analytics" class="analytics"></section>
+
+      <section id="featureGrid" class="feature-grid" aria-live="polite"></section>
+    </main>
+
+    <dialog id="featureDialog">
+      <article>
+        <h2 id="dialogTitle"></h2>
+        <p id="dialogCategory" class="muted"></p>
+        <p id="dialogDescription"></p>
+        <button id="closeDialogBtn">Close</button>
+      </article>
+    </dialog>
+
+    <footer>
+      <small>
+        Built for documentation, in-app explanations, and marketing-ready feature narratives.
+      </small>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
